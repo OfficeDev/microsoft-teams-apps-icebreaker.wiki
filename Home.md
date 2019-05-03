@@ -4,6 +4,9 @@ A lot of good things in life come about through just happenstance. Icebreaker en
 
 **Applicable scenarios:** Icebreaker works really well for cultivating small interest-based communities within your organization. For example, an organization may leverage this bot for a DevOps interest group to help facilitate organic cross-pollination of ideas and best practices. Another common use case is new employees’ cohorts to help employees learn more about each other and assimilate better in the new environment.
 
+
+**placeholder for image and GIF - welcome tour and scheduling GIF**
+
 <a href="url"><img src="https://github.com/OfficeDev/microsoft-teams-icebreaker-app/blob/master/Icebreaker.PNG" align="center" height="500" width="500" ></a>
 
 
