@@ -18,7 +18,7 @@ This happens when the Microsoft Azure AD application ID entered during the setup
 Either register a new multi-tenant Microsoft Azure AD application or delete the bot registration that is currently using the attempted Microsoft Azure AD application ID.
 
 ### 2. Error when attempting to use capital letter in the Cosmos database creation
-![Error for capital letter in Cosmos DB creation](images/troubleshooting_capital_letter_db.png)
+![Error for capital letter in Cosmos DB creation](images/troubleshooting_capital_letter_cosmos_db.png)
 ```
 The character 'I' at index 0 is not allowed in the DatabaseAccount name ActivityId: XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX, Microsoft.Azure.Documents.Common/2.2.0.0
 ```
