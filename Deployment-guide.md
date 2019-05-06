@@ -2,7 +2,7 @@
 
 To begin, you will need:
 * An Azure subscription where you can create the following kinds of resources:
-    * Azure Function
+    * Azure Logic App
     * App service
     * App service plan
     * Bot channels registration

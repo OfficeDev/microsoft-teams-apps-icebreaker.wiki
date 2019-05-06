@@ -2,7 +2,7 @@
 
 The **Icebreaker** application has two main components:
 * **Teams Bot**: An Azure App Service web app that functions as the Teams Bot
-* **Pairup Logic App**: An Azure function configured to send a request to the bot to initiate the pairups at the appropriate time
+* **Pairup Logic App**: An Azure Logic App configured to send a request to the bot to initiate the pairups at the appropriate time
 
 ## Teams Bot
 
@@ -12,4 +12,4 @@ The web app also implements the ProcessNow endpoint. This endpoint, when called 
 
 ## Pairup Logic App
 
-The Pairup Logic App is an Azure function triggered with a [Recurrence trigger](https://docs.microsoft.com/en-us/azure/connectors/connectors-native-recurrence) set up to occur as often as you would like Icebreaker to create matches for your organization. Once initialized with this trigger, the Azure function uses an [HTTP action](https://docs.microsoft.com/en-us/azure/connectors/connectors-native-http) to send an HTTP GET request to the Teams Bot in order trigger the bot to start making pairups. In order for this GET request to be accepted by the Teams Bot, the Azure function must send a Key in the URL of the request that is aligned between the Pairup Logic App and the Teams Bot.
+The Pairup Logic App is an Azure Logic App triggered with a [Recurrence trigger](https://docs.microsoft.com/en-us/azure/connectors/connectors-native-recurrence) set up to occur as often as you would like Icebreaker to create matches for your organization. Once initialized with this trigger, the Azure Logic App uses an [HTTP action](https://docs.microsoft.com/en-us/azure/connectors/connectors-native-http) to send an HTTP GET request to the Teams Bot in order trigger the bot to start making pairups. In order for this GET request to be accepted by the Teams Bot, the Azure Logic App must send a Key in the URL of the request that is aligned between the Pairup Logic App and the Teams Bot.
