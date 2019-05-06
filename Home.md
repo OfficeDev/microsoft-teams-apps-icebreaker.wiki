@@ -12,3 +12,4 @@ A lot of good things in life come about through just happenstance. Icebreaker en
 * Deploying the app
     * [Deployment guide](Deployment-guide)
     * [Troubleshooting](Troubleshooting)
+* [Best practices](Best-practices-when-using-Icebreaker)
