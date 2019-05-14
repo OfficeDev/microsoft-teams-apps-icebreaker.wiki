@@ -41,4 +41,4 @@ Change the "Supported account types" setting for the app by navigating to App re
 
 ## Didn't find your problem here?
 
-Please report the issue [here](https://github.com/OfficeDev/microsoft-teams-icebreaker-app/issues/new). Thank you!
+Please, report the issue [here](https://github.com/OfficeDev/microsoft-teams-icebreaker-app/issues/new). Thank you!
