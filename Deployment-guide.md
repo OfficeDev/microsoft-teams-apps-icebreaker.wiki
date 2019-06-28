@@ -9,6 +9,7 @@ To begin, you will need:
     * Azure Cosmos DB account
     * Application Insights
 * A copy of the Icebreaker app GitHub repo (https://github.com/officedev/microsoft-teams-icebreaker-app)
+* This is not a pre-requisite per se, but here is a video walkthrough of this deployment if you'd like to follow along as you go through your own deployment.  [Icebreaker deployment video walkthrough](https://www.youtube.com/watch?v=BkoLT3MEtZg)
 
 ## Step 1: Register Microsoft Azure AD application
 
