@@ -1,5 +1,11 @@
 Want to take a stab at extending Icebreaker? Here are some ideas:
 
+# Change the pair up schedule
+
+Here's a cool video another community member produced outlining how to trigger custom pair ups. 
+
+[How to: Adjust the Pairing Schedule of the Icebreaker Bot (Teams App Template)](https://blog.thoughtstuff.co.uk/2019/07/how-to-adjust-the-pairing-schedule-of-the-icebreaker-bot-teams-app-template/)
+
 # Post-meeting follow-up
 
 After a few days, ask the users that you've matched how their meetups went.
