@@ -28,7 +28,11 @@ If Icebreaker is working well for your team, consider creating another team for 
 
 Leverage the team channel to drive discussions and encourage people to share experiences. New members will find this as helpful context as they decide to engage with each other. 
 
-## 6. Need a break from your busy social life? It's ok to take a breather.
+## 6. Plant influencers 
+
+Talk to a few key influencers in the team and have them post discussions and selfies so it encourages rest of the group to engage. Maintain active interest by posting your own thoughts and perspectives. 
+
+## 7. Need a break from your busy social life? It's ok to take a breather.
 
 We understand that life gets busy and meeting up with new people isn’t always possible. There are two options available to take a break (for example, when you’re traveling, on vacation or busy at work): 
 
