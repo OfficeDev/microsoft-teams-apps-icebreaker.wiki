@@ -32,7 +32,7 @@ Register one **multi-tenant** Azure AD application with one Secret.
 
     ![Azure AD app overview page](images/multitenant_app_overview.png)
 
-1. On the side rail in the Manage section, navigate to the "Certificates & secrets" section. In the Client secrets section, click on "+ New client secret". Add a description for the secret, and for the Expires selection, select **Never**. Click "Add".
+1. On the side rail in the Manage section, navigate to the "Certificates & secrets" section. In the Client secrets section, click on "+ New client secret". Add a description for the secret and select an expiry time. Click "Add".
 
     ![Azure AD app overview page](images/multitenant_app_secret.png)
 
