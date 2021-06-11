@@ -19,7 +19,7 @@ If you need more information on these offerings for US Sovereign Cloud, please r
 -	From a web browser, go to https://gettenantpartitionweb.azurewebsites.net/ 
 -	Enter the name of your Azure AD tenant – e.g. contoso.onmicrosoft.com.
 -	Press “Lookup tenant” and check the results.
- 
+
 |Lookup Results|Mapping|
 |-----------|---------
 |Azure AD Instance: Azure AD Global, Tenant Scope: Not applicable |O365 Commercial|
@@ -195,13 +195,11 @@ At this point you have 2 unique values:
   
 1. Click on the "Deploy to Azure" button below.
 
-[![Deploy to Azure](https://azuredeploy.net/deploybutton.png)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FOfficeDev%2Fmicrosoft-teams-apps-workplaceawards%2Fmaster%2FDeployment%2FGCC%2Fbotazuredeploy.json)
+  [![Deploy to Azure](https://azuredeploy.net/deploybutton.png)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FOfficeDev%2Fmicrosoft-teams-apps-workplaceawards%2Fmaster%2FDeployment%2FGCC%2Fbotazuredeploy.json)
 
 2. When prompted, log in to your **Azure Commercial subscription**.
 
 3. Azure will create a "Custom deployment" based on the ARM template and ask you to fill in the template parameters.
-
-[[/images/CustomDeployment.PNG|Custom deployment page]]
 
 4. Select a subscription and resource group.
 
@@ -209,7 +207,6 @@ At this point you have 2 unique values:
     - The Resource group location MUST be in a datacenter that supports Application Insights.
 
 5. Enter a "Base Resource Name", which the template uses to generate names for the other resources.
-    - The app service name `[Base Resource Name]`, must be available. For example, if you select contosoicebreaker as the base name, the name contosoicebreaker must be available (not taken); otherwise, the deployment will fail with a Conflict error.
     - Note the base resource name that you selected. We will need it later.
   
 6. Fill in the various IDs in the template:
@@ -222,8 +219,6 @@ Make sure that the values are copied as-is, with no extra spaces. The template c
 7. If you wish to change the app name, description, and icon from the defaults, modify the corresponding template parameters.
 
 8. Click on "Review+Create" to start the deployment. It will validate the parameters provided in the template .Once the validation is passed, click on create to start the deployment.
-
-[[/images/Validationpassed.png|Deploy to Azure]]
 
 9. Wait for the deployment to finish. You can check the progress of the deployment from the "Notifications" pane of the Azure Portal.
 
