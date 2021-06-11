@@ -275,7 +275,7 @@ Make sure that the values are copied as-is, with no extra spaces. The template c
 
 [[images/app_service_url.png|App service URL]]
 
-## 4. Create the Teams app package
+## Step 4. Create the Teams app package
 
 1. Open the `Manifest\manifest.json` file in a text editor.
 
@@ -299,7 +299,7 @@ Make sure that the values are copied as-is, with no extra spaces. The template c
 
 [[images/app_package_zip.png|Teams app package ZIP file]]
 
-## 5. Run the app in Microsoft Teams
+## Step 5. Run the app in Microsoft Teams
 
 1. If your tenant has sideloading apps enabled, you can install your app to a team by following the instructions below.
 
