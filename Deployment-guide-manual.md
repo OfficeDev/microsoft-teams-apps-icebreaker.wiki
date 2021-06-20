@@ -64,8 +64,6 @@ At this point you have 2 unique values:
 
 1. Azure will create a "Custom deployment" based on the ARM template and ask you to fill in the template parameters.
 
-    ![Custom deployment page](images/custom_deployment.png)
-
 1. Select a subscription and resource group.
     * We recommend creating a new resource group.
     * The resource group location MUST be in a datacenter that supports Application Insights. For an up-to-date list, refer to https://azure.microsoft.com/en-us/global-infrastructure/services/?products=monitor, under "Application Insights".
@@ -76,9 +74,7 @@ At this point you have 2 unique values:
 
     Make sure that the values are copied as-is, with no extra spaces. The template checks that the GUID is exactly 36 characters.
 
-1. Agree to the Azure terms and conditions by clicking on the check box “I agree to the terms and conditions stated above” located at the bottom of the page.
-
-1. Click on “Purchase” to start the deployment.
+1. Click on "Review + create" to start the deployment. It will validate the parameters provided in the template. Once the validation is passed, click on "Create" to start the deployment.
 
 1. Wait for the deployment to finish. You can check the progress of the deployment from the "Notifications" pane of the Azure Portal.
 

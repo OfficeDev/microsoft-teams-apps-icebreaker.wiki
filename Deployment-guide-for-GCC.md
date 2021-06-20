@@ -218,7 +218,7 @@ Make sure that the values are copied as-is, with no extra spaces. The template c
 
 7. If you wish to change the app name, description, and icon from the defaults, modify the corresponding template parameters.
 
-8. Click on "Review+Create" to start the deployment. It will validate the parameters provided in the template .Once the validation is passed, click on create to start the deployment.
+8. Click on "Review + create" to start the deployment. It will validate the parameters provided in the template. Once the validation is passed, click on "Create" to start the deployment.
 
 9. Wait for the deployment to finish. You can check the progress of the deployment from the "Notifications" pane of the Azure Portal.
 
@@ -238,9 +238,7 @@ Make sure that the values are copied as-is, with no extra spaces. The template c
 
 2. When prompted, log in to your **Azure Government subscription**.
 
-3. Azure will create a "Custom deployment" based on the ARM template and ask you to fill in the template parameters.
-
-[[images/custom_deployment_gcc.png|Custom deployment page]]
+3. Azure will create a "Custom deployment" based on the ARM template and ask you to fill in the template parameters.]
 
 4. Select a subscription and a resource group.
    - We recommend creating a new resource group.
